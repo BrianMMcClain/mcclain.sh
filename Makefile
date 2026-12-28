@@ -8,7 +8,7 @@ help:
 
 #preview: @ Start the Hugo server and update as changes are made
 preview:
-	hugo server -D
+	hugo server -D --bind 0.0.0.0
 
 #build: @ Build the website to /ppublic
 build:

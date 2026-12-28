@@ -2,8 +2,6 @@
 
 <meta name="Description" content="{{ $params.description | default .Site.Params.description }}">
 
-{{- template "_internal/opengraph.html" . -}}
-
 {{- with $.Params.images -}}
 <meta name="twitter:card" content="summary"/>
 <meta name="twitter:image" content="{{ index . 0 | absURL }}"/>

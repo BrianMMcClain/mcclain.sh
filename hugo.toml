@@ -1,5 +1,5 @@
 baseURL = 'https://mcclain.sh/'
-languageCode = 'en-us'
+locale = 'en-us'
 languageName = "English"
 title = 'mcclain.sh'
 theme = "LoveIt"
